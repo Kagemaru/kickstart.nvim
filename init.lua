@@ -324,6 +324,7 @@ require('lazy').setup({
         { '<leader>c', group = '[C]ode' },
         { '<leader>d', group = '[D]ocument' },
         { '<leader>r', group = '[R]ename' },
+        { '<leader>R', group = '[R]EST (kulala)' },
         { '<leader>s', group = '[S]earch', mode = { 'n', 'v' } },
         { '<leader>w', group = '[W]orkspace' },
         { '<leader>t', group = '[T]oggle/[T]erminal' },
